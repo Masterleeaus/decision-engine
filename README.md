@@ -23,6 +23,12 @@
 
 ---
 
+## Relationship to the final Titan Zero architecture
+
+This is a reusable domain-neutral decision-engine source project, not another service-business platform. Titan Zero selectively integrates compatible capabilities through #735/#737. Deterministic evidence, objectives, constraints and feasibility come first; for consequential ambiguity Zero constructs, Infinity challenges and supplies a complete alternative, Unity synthesises both into a third path, and Variation offers distinct feasible options. Recommendations never confer execution authority; the host owns records, approvals, actions and receipts. Standalone module evidence is not proof of native integration.
+
+[Canonical product roadmap](https://github.com/Masterleeaus/Titan-Zero/issues/615) · [Final product architecture](https://github.com/Masterleeaus/Titan-Zero/blob/docs/final-product-architecture-20261218/docs/FINAL_PRODUCT_ARCHITECTURE.md).
+
 ## Overview
 
 Teams make consequential choices with evidence scattered across systems, objectives pulling in different directions, and policy or approval requirements that are easy to lose in a score. Decision Engine turns those inputs into a decision path that a reviewer can inspect from source evidence to recommendation.
